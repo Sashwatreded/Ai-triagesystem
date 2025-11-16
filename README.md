@@ -18,21 +18,19 @@ This system provides automated security log analysis, threat detection, severity
 
 ## Project Structure
 
-```
 security-triage-system/
 ├── backend/
-│   ├── api/
-│   ├── models/
-│   ├── preprocessing/
-│   ├── ml/
-│   └── utils/
+│ ├── api/
+│ ├── models/
+│ ├── preprocessing/
+│ ├── ml/
+│ └── utils/
 ├── frontend/
 ├── database/
 ├── datasets/
 ├── docs/
 ├── tests/
 └── config/
-```
 
 ## Installation
 
@@ -52,4 +50,3 @@ Complete project documentation available in `docs/` directory.
 ## License
 
 This project is for educational and research purposes.
-
